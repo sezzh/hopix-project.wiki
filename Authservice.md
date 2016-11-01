@@ -4,7 +4,7 @@
 
 ## ¿Como comenzar a usar authservice?
 
-1. Crear una base de datos y un usuario en Postgres
+### 1. Crear una base de datos y un usuario en Postgres
 
 > Archivo a ejecutar `init_database.sql` en el se contienen los parametros de entrada de nueva base de datos y del usuario a crear, así como asignación de ese usuario a esa base de datos creada:
 
@@ -15,7 +15,7 @@
 
 `psql -h localhost -U postgres --file=init_database.sql --variable=BDNAME=<string> --variable=PASSWORDDB=<"'string'"> --variable=PROJECTUSER=<string>`
 
-2. Realizar la migración de la base de datos a Postgres
+### 2. Realizar la migración de la base de datos a Postgres
 
 > Archivo a ejecutar `migrate.py` este archivo nos permite las siguientes acciones:
 
