@@ -8,7 +8,7 @@
 
 Archivo a ejecutar `init_database.sql` en el se contienen los parametros de entrada de nueva base de datos y del usuario a crear, así como asignación de ese usuario a esa base de datos creada:
 
-* `--variable=DBNAME` : Nombre de la base de datos a crear
+* `--variable=BDNAME` : Nombre de la base de datos a crear
 * `--variable=PASSWORDDB` : Contraseña del usuario a crear
 * `--variable=PROJECTUSER` : Nombre del usuario a crear
 
