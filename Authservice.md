@@ -36,6 +36,16 @@ Archivo a ejecutar `create_superuser.py`
 - _`python create_superuser.py`_  
 
 
+### 4. ¿Como crear nuevas tablas o nuevas columnas y realizar su migración? :+1: 
 
+Archivo a ejecutar `migrate.py` : 
 
+* Crea los archivos de los modelos agregando y/o elimando campos y/o tablas también actualiza la tabla del versionado en la base de datos.
+ 
+* Es imperativo que si la base de datos ya contiene registros y se desea agregar un nuevo campo a una tabla este campo contenga `server_default` con un valor referente a la información de dicho campo.
+
+- _`python migrate.py db migrate`_
+
+* El siguiente comando crea y/o elimina tablas y/o campos dentro de nuestra base de datos, si ya existen datos estos no se perderan.
+- _`python migrate.py db upgrade`_
 
