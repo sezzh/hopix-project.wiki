@@ -26,6 +26,18 @@ Archivo a ejecutar `migrate.py` este archivo nos permite las siguientes acciones
 * Crea los archivos de los modelos y crea dentro de la base de datos una tabla de versionado.
 - _`python migrate.py db migrate`_
 
+> En caso de ocupar un tipo de dato ARRAY de SQLAlchemy o un tipo de dato con anidación en los modelos agregar directamente en el archivo de la carpeta **migrations**.
+
+- _`SQLAlchemy as sa`_
+
+> Tendríamos algo  como esto:
+
+- _`name_attribute = sa.Column(sa.ARRAY(String))`_
+
+> Agregar `sa` al `String` o al tipo de dato correspondiente.
+
+- _`name_attribute = sa.Column(sa.ARRAY(sa.String))`_
+
 * Crea las tablas correspondientes dentro de la base de datos.
 - _`python migrate.py db upgrade`_
 
